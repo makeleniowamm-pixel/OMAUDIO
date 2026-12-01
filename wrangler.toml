@@ -1,12 +1,12 @@
-name = "portfolio"
+name = "omaudio"
 compatibility_date = "2025-01-01"
 pages_build_output_dir = "public"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "portfolio"
-database_id = "REPLACE_WITH_D1_ID"
+database_name = "omaudio"
+database_id = "cef762f4-8ed3-4a9d-a493-507042afac32"
 
 [[r2_buckets]]
 binding = "R2"
-bucket_name = "portfolio-images"
+bucket_name = "omaudio-images"
